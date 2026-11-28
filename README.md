@@ -18,7 +18,7 @@ Copyright (c) 2026 Aryanmouli Cherupalli
 
 ## Live
 
-- **Web app: https://mediguide-dusky.vercel.app
+- **Web app:** https://mediguide-dusky.vercel.app
 - **GitHub:** https://github.com/Aryanch1/MediGuide
 - **Design (Figma):** https://www.figma.com/design/0FIqvwkTT1AmYzPLsINlO8
 
